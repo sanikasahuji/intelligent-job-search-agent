@@ -1,4 +1,5 @@
-# middle-america-job-agent
+# intelligent-job-search-agent
+
 
 AI agent that discovers AI Engineer jobs at mid-sized Middle American companies, ranks them, and generates tailored applications.
 
